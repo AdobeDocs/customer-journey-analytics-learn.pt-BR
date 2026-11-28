@@ -28,5 +28,5 @@ ht-degree: 0%
 Entenda como tratar dados como um produto na implementação do Customer Journey Analytics, com foco em pipelines de dados, ativação e casos de uso de downstream.
 
 <!-- 62_S113_3442460_59_data-as-a-product-planning-your-cja-implementation -->
->[!VIDEO](https://video.tv.adobe.com/v/3458332/?learn=on&enablevpops=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508760/?captions=por_br&learn=on&enablevpops=true)
 
